@@ -9,9 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
-<script>/* apply saved or system theme before paint */
+<script>/* light by default; dark only if the visitor chose it */
 (function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
-if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t!=='dark')t='light';
 document.documentElement.dataset.theme=t})();</script>
 </head>
 <body>
@@ -68,7 +68,6 @@ document.documentElement.dataset.theme=t})();</script>
       <div><dt>Current</dt><dd>Postdoc, Institut Fresnel, Marseille</dd></div>
       <div><dt>PhD, physics · 2024</dt><dd>Adam Mickiewicz University, Poznań</dd></div>
       <div><dt>Methods</dt><dd>Optical sensing, pulse-echo, attenuation spectroscopy, k-Wave, beamforming</dd></div>
-      <div><dt>Tools</dt><dd>MATLAB, Python, instrument control &amp; GUIs</dd></div>
     </dl>
   </div>
 </section>
@@ -84,7 +83,7 @@ document.documentElement.dataset.theme=t})();</script>
       <a href="projects.html#pulse-echo">
         <img src="img/pulse-echo.jpg" alt="Pulse-echo scanning setup on an optical table" loading="lazy">
         <h3>Pulse-echo platform</h3>
-        <p>Maps polymer film thickness and uniformity across a sensor at 1&nbsp;µm scan resolution.</p>
+        <p>Characterises the acoustic and mechanical properties of the sensor’s polymer film, scanning at 1&nbsp;µm resolution.</p>
       </a>
       <a href="projects.html#sensitivity">
         <img src="img/sensitivity.jpg" alt="Acousto-optical characterisation setup" loading="lazy">
