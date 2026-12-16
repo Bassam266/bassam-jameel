@@ -1,151 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Bassam Jameel — Ultrasound Sensing &amp; Photoacoustic Imaging</title>
-<meta name="description" content="Bassam Jameel — physicist and postdoctoral researcher in ultrasound sensing, acoustic scattering, and photoacoustic imaging at the Fresnel Institute (CNRS / Aix-Marseille University)." />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bassam Jameel — Optical ultrasound sensing &amp; photoacoustic imaging</title>
+<meta name="description" content="Bassam Jameel, postdoctoral researcher at Institut Fresnel (CNRS / Aix-Marseille University), building optical ultrasound sensors for photoacoustic imaging.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- ==================== HEADER (same on every page — keep in sync) ==================== -->
-<header id="header">
-  <div class="wrap bar">
-    <!-- <a class="brand" href="index.html" aria-label="Bassam Jameel — home">
-      <span class="mark">BJ</span><span class="name">Bassam Jameel</span>
-    </a> -->
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+<!-- ===== TOP BAR (same on every page) ===== -->
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="index.html">Bassam Jameel</a>
+    <button class="menu" aria-label="Menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
     </button>
-    <nav class="links" id="nav">
-      <a href="index.html" class="active" aria-current="page">Home</a>
-      <a href="projects.html">Technical Projects and Simulations</a>
-      <a href="achievements.html">Scientific Achievements</a>
-      <a class="btn btn-ghost" href="contact.html">Contact</a>
+    <nav class="nav">
+      <a href="projects.html">Projects</a>
+      <a href="achievements.html">Publications &amp; talks</a>
+      <a href="contact.html">Contact</a>
+      <a class="cv" href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </nav>
   </div>
 </header>
 
-<!-- ==================== HERO ==================== -->
+<main id="main">
+
+<!-- ===== HERO ===== -->
 <section class="hero">
-  <canvas id="wave" aria-hidden="true"></canvas>
   <div class="wrap">
-    <!-- <span class="eyebrow">Postdoctoral Researcher · Fresnel Institute · CNRS / Aix-Marseille</span> -->
-    <!-- <h1>PhD, Ultrasound Systems & Sensor Engineering</h1> -->
-    <p class="lede">I'm Bassam Jameel, a physicist building high-frequency optical ultrasound sensors for photoacoustic imaging, and modelling how sound scatters through complex matter.</p>
-    <!-- <div class="cta-row">
-      <a class="btn btn-primary" href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">Download CV <span class="arrow">&rarr;</span></a>
-    </div> -->
-  </div>
-</section>
-
-<!-- ==================== ABOUT ==================== -->
-<section class="section" id="about">
-  <div class="wrap about-grid reveal">
-    <div class="portrait">
-      <!-- Replace with your photo: <img src="BJPhoto.png" alt="Bassam Jameel"> -->
-        <img src="BJPhoto.png" alt="Bassam Jameel">
-      
-      <!-- <span class="monogram">BJ</span> -->
-      <!-- <span class="tag">Marseille, France</span> -->
+    <div>
+      <h1>Bassam<br>Jameel</h1>
+      <p class="role"><b>Postdoctoral researcher</b> · Institut Fresnel, CNRS / Aix-Marseille University</p>
+      <p class="lede">I build high-frequency optical ultrasound sensors for photoacoustic imaging, and the instruments, software and reconstruction methods that turn their signals into images.</p>
+      <div class="actions">
+        <a class="btn" href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="plain" href="projects.html">See projects →</a>
+        <a class="plain" href="https://github.com/Bassam266" target="_blank" rel="noopener">GitHub</a>
+        <a class="plain" href="https://scholar.google.com/citations?user=Ug_-GUYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      </div>
     </div>
-    <div class="about-body">
-      <span class="eyebrow">About</span>
-      <div class="sec-head" style="margin:.9rem 0 1.5rem"><h2>Physicist working across imaging, sensing &amp; materials</h2></div>
-      <p>Bassam Jameel is a physicist and postdoctoral researcher specialising in <strong>ultrasound systems, acoustic sensing, and photoacoustic imaging</strong>. His doctoral research focused on the quantitative, non-destructive characterisation of complex colloidal systems; including magnetic fluids and Pickering emulsions; using ultrasound attenuation spectroscopy, acoustic scattering modelling, and numerical simulation.</p>
-      <p>He is currently a postdoctoral researcher at the <strong>Fresnel Institute</strong> (Aix-Marseille University / CNRS), developing high-frequency optical ultrasound sensors for photoacoustic imaging. His work spans sensor fabrication, signal-chain optimisation, acoustic field modelling, and image reconstruction, bridging biomedical imaging, non-destructive evaluation, and materials characterisation.</p>
-      <div class="wrap reveal">
-    <div class="sec-head" style="margin-top:3.5rem;margin-bottom:1rem">
-      <span class="eyebrow">Interests</span>
-      <!-- <h2 style="font-size:1.6rem">Topics I care about</h2> -->
-    </div>
-    <div class="chips">
-      <span class="chip">Ultrasound signal processing</span>
-      <span class="chip">Photoacoustic imaging</span>
-      <span class="chip">Acoustic sensor development</span>
-      <span class="chip">Non-destructive evaluation</span>
-      <span class="chip">Ultrasound scattering theory</span>
-      <span class="chip">Acoustic field modelling</span>
-      <span class="chip">Medical imaging analysis</span>
-      <span class="chip">Soft matter &amp; colloidal systems</span>
-    </div>
-  </div>
-      <!-- <div class="timeline">
-        <div class="tl-item"><div class="yr">2024 &mdash; present</div><div class="role">Postdoctoral Researcher, Physics</div><div class="place">Fresnel Institute, Aix-Marseille University / CNRS &mdash; Marseille</div></div>
-        <div class="tl-item"><div class="yr">2024</div><div class="role">Ph.D. in Physics</div><div class="place">Adam Mickiewicz University &mdash; Pozna&nacute;, Poland</div></div>
-        <div class="tl-item"><div class="yr">2020</div><div class="role">M.Sc., Physics of Advanced Materials</div><div class="place">Adam Mickiewicz University &mdash; Pozna&nacute;, Poland</div></div>
-        <div class="tl-item"><div class="yr">2015</div><div class="role">B.Sc. in Physics</div><div class="place">Al-Mustansiriyah University &mdash; Baghdad, Iraq</div></div>
-      </div> -->
-    </div>
-  </div>
-</section>
-
-<!-- ==================== RESEARCH CARDS -> link to the new pages ==================== -->
-<section class="section" style="background:var(--paper-2);border-block:1px solid var(--line)">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">What I work on</span>
-      <h2>Two ways into the work</h2>
-      <!-- <p>From hands-on signal processing and open lab notes to peer-reviewed papers and conference talks.</p> -->
-    </div>
-    <div class="cards">
-      <a class="card reveal" href="projects.html">
-        <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="M7 15l3-4 3 3 4-7"/></svg></span>
-        <h3>Technical Projects</h3>
-        <p>Signal processing, image processing, and simulation projects; from raw echoes to reconstructed images; plus scientific blog on the same work.</p>
-        <span class="more">List of projects <span class="arrow">&rarr;</span></span>
-      </a>
-      <a class="card reveal" href="achievements.html">
-        <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12h3l2-7 4 14 3-9 2 4h6"/></svg></span>
-        <h3>Scientific Achievements</h3>
-        <p>Peer-reviewed publications and conference talks on ultrasound attenuation spectroscopy, magnetic fluids, and Pickering emulsions.</p>
-        <span class="more">See publications &amp; conferences <span class="arrow">&rarr;</span></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== FRESNEL PHOTO ====================
-     EDIT: replace images/fresnel-photo.jpg with the real file. -->
-<!-- <section class="section">
-  <div class="wrap reveal" style="text-align:center">
-    <figure style="margin:0 auto;max-width:480px">
-      <img src="BJPhoto_3.jpg"Bassam Jameel at the Fresnel Institute" style="display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line)" />
+    <figure class="figure">
+      <div class="plot"><svg id="fp" role="img" aria-label="Reflectivity curve of a Fabry–Pérot sensor with the bias point on the steepest slope, moving as an acoustic wave passes, and the resulting reflected-light signal."></svg></div>
+      <figcaption><b>Fig. 1</b> — How a Fabry–Pérot ultrasound sensor works. The laser is tuned to the steepest point of a reflectivity fringe; a passing sound wave shifts the fringe, and the reflected light carries the acoustic signal.</figcaption>
     </figure>
   </div>
-</section> -->
+</section>
 
-<!-- ==================== CTA BAND ==================== -->
-<section class="section">
-  <div class="wrap reveal">
-    <div class="cta-band">
-      <div>
-        <!-- <h2>Let's get the research to the next step.</h2> -->
-        <h2>Open to collaborations in ultrasound sensing, imaging, and non-destructive testing.</h2>
-        <!-- <p>Open to collaborations in ultrasound sensing, imaging, and non-destructive evaluation.</p> -->
-      </div>
-      <a class="btn btn-primary" href="contact.html">Contact me <span class="arrow">&rarr;</span></a>
+<!-- ===== RESEARCH ===== -->
+<section class="band" id="research">
+  <div class="wrap research">
+    <div class="portrait"><img src="img/portrait.jpg" alt="Portrait of Bassam Jameel" width="853" height="825"></div>
+    <div>
+      <h2>Research</h2>
+      <p>At Institut Fresnel I develop optical ultrasound sensors for photoacoustic imaging. The work covers the full chain: fabricating the sensors, building the platforms that measure their sensitivity and frequency response, modelling the acoustic field, and reconstructing images from the recorded signals.</p>
+      <p>My PhD was on non-destructive characterisation of complex colloids, magnetic fluids and Pickering emulsions, using ultrasound attenuation spectroscopy, acoustic scattering models and numerical simulation.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Now</dt><dd>Postdoc, Institut Fresnel, Marseille</dd></div>
+      <div><dt>PhD, physics · 2024</dt><dd>Adam Mickiewicz University, Poznań</dd></div>
+      <div><dt>Methods</dt><dd>Optical sensing, pulse-echo, attenuation spectroscopy, k-Wave, beamforming</dd></div>
+      <div><dt>Tools</dt><dd>MATLAB, Python, instrument control &amp; GUIs</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ===== SELECTED WORK ===== -->
+<section class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Selected work</h2>
+      <a href="projects.html">All projects →</a>
+    </div>
+    <div class="work">
+      <a href="projects.html#pulse-echo">
+        <img src="img/pulse-echo.jpg" alt="Pulse-echo scanning setup on an optical table" loading="lazy">
+        <h3>Pulse-echo platform</h3>
+        <p>Maps polymer film thickness and uniformity across a sensor at 1&nbsp;µm scan resolution.</p>
+      </a>
+      <a href="projects.html#sensitivity">
+        <img src="img/sensitivity.jpg" alt="Acousto-optical characterisation setup" loading="lazy">
+        <h3>Sensor sensitivity &amp; frequency response</h3>
+        <p>An acousto-optical platform that measures how well each fabricated sensor detects sound.</p>
+      </a>
+      <a href="projects.html#das-experimental">
+        <img class="fit" src="img/das-exp.jpg" alt="Transducer elements scanning an image grid" loading="lazy">
+        <h3>Delay-and-sum beamforming</h3>
+        <p>Image reconstruction from experimental RF data, comparing one emission with twelve.</p>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ==================== FOOTER (same on every page) ==================== -->
-<footer>
+<!-- ===== PUBLICATIONS ===== -->
+<section class="band">
   <div class="wrap">
-    <span class="copy">&copy; <span id="yr"></span> Bassam Jameel &middot; Marseille, France</span>
-    <span class="foot-links">
-      <a href="index.html">Home</a>
-      <a href="projects.html">Technical Projects</a>
-      <a href="achievements.html">Scientific Achievements</a>
+    <div class="band-head">
+      <h2>Recent publications</h2>
+      <a href="achievements.html">All publications &amp; talks →</a>
+    </div>
+    <ol class="pubs">
+      <li>
+        <span class="yr">2024</span>
+        <div><div class="t">Optimization of ultrasound heating with Pickering droplets using core-shell scattering theory</div>
+        <div class="v"><b>Jameel, B.</b>, Harkavyi, Y., Bielas, R., Józefczak, A. — <i>Ultrasonics Sonochemistry</i>, 106965</div></div>
+        <a class="doi" href="https://doi.org/10.1016/j.ultsonch.2024.106965" target="_blank" rel="noopener">DOI</a>
+      </li>
+      <li>
+        <span class="yr">2024</span>
+        <div><div class="t">Ultrasound control of Pickering-emulsion based capsule preparation</div>
+        <div class="v">Ratajczak, F., <b>Jameel, B.</b>, Bielas, R., Józefczak, A. — <i>Sensors</i>, 24(17), 5710</div></div>
+        <a class="doi" href="https://doi.org/10.3390/s24175710" target="_blank" rel="noopener">DOI</a>
+      </li>
+      <li>
+        <span class="yr">2023</span>
+        <div><div class="t">Ultrasound measurements of particle shells in magnetic Pickering emulsions</div>
+        <div class="v"><b>Jameel, B.</b>, Bielas, R., Józefczak, A. — <i>Measurement</i>, 113409</div></div>
+        <a class="doi" href="https://doi.org/10.1016/j.measurement.2023.113409" target="_blank" rel="noopener">DOI</a>
+      </li>
+      <li>
+        <span class="yr">2023</span>
+        <div><div class="t">Magnetorheology characterization of oil-in-oil magnetic Pickering emulsions</div>
+        <div class="v"><b>Jameel, B.</b>, Paulovičová, K., Tóthová, J., Rajňák, M., Molčan, M., Bielas, R., Józefczak, A. — <i>Journal of Magnetism and Magnetic Materials</i>, 171433</div></div>
+        <a class="doi" href="https://doi.org/10.1016/j.jmmm.2023.171433" target="_blank" rel="noopener">DOI</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER (same on every page) ===== -->
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span data-year></span> Bassam Jameel · Marseille, France</span>
+    <nav>
       <a href="contact.html">Contact</a>
-    </span>
+      <a href="https://github.com/Bassam266" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=Ug_-GUYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
   </div>
 </footer>
 
-<script src="main.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

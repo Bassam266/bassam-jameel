@@ -1,286 +1,224 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Technical Projects and Simulations — Bassam Jameel</title>
-<meta name="description" content="Signal processing, imaging, and acoustic simulation projects by Bassam Jameel, plus scientific blog notes on ultrasound image reconstruction and sensor simulation." />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Bassam Jameel</title>
+<meta name="description" content="Sensor characterisation platforms, instrument software, image reconstruction and acoustic simulation projects by Bassam Jameel, with code and write-ups.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header id="header">
-  <div class="wrap bar">
-    <!-- <a class="brand" href="index.html" aria-label="Bassam Jameel — home">
-      <span class="mark">BJ</span><span class="name">Bassam Jameel</span>
-    </a> -->
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="index.html">Bassam Jameel</a>
+    <button class="menu" aria-label="Menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
     </button>
-    <nav class="links" id="nav">
-      <a href="index.html">Home</a>
-      <a href="projects.html" class="active" aria-current="page">Technical Projects and Simulations</a>
-      <a href="achievements.html">Scientific Achievements</a>
-      <a class="btn btn-ghost" href="contact.html">Get in touch</a>
+    <nav class="nav">
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="achievements.html">Publications &amp; talks</a>
+      <a href="contact.html">Contact</a>
+      <a class="cv" href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </nav>
   </div>
 </header>
 
-<section class="page-hero">
-  <div class="wrap">
-    <div class="crumbs"><a href="index.html">Home</a> / Technical Projects and Simulations</div>
-    <h1>Technical Projects and Simulations</h1>
-    <p>Practical work in the system automation, signal processing, image processing, AI, and acoustic simulation.</p>
-  </div>
-  <!-- <svg class="wline" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 H300 l20-22 30 44 25-52 18 40 22-18 H1200" fill="none" stroke="#1CC4D6" stroke-width="2" opacity=".6"/></svg> -->
-</section>
+<main id="main">
 
-<!-- ==================== PROJECTS ====================
-     EDIT: duplicate a .proj block per project. -->
-<section class="section">
+<section class="page-head">
   <div class="wrap">
-      <div class="sec-head reveal">
-      <!-- <span class="eyebrow">Scientific Blogs</span> -->
-      <h2>Technical Projects</h2>
-      <p>Practical work in sensor characterization, ultrasound signal processing, and image processing.</p>
-    </div>
-    <div class="proj-grid reveal">
-      <!-- <div class="proj">
-        <div class="proj-body">
-          <span class="k">SIGNAL PROCESSING</span>
-          <h3>Ultrasound attenuation spectroscopy</h3>
-          <p>Extracting particle-size and concentration information from broadband attenuation measurements of magnetic fluids.</p>
-          <a class="more" href="https://github.com/Bassam266/Signal-Processing" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_4.png" alt="Ultrasound attenuation spectroscopy"></div>
-      </div> -->
-      <div class="proj" style="background:var(--ink-2);border-color:var(--line-d);color:#fff">
-        <div class="proj-body">
-          <span class="k">Characterization AND SIGNAL PROCESSING</span>
-          <h3>Ultrasound transducer characterization</h3>
-          <p>A hydrophone-based setup for calibrating the ultrasound transducer, measuring the delivered acoustic pressure as a function of frequency. This calibration is essential for determining the noise-equivalent pressure (NEP) of optical ultrasound sensors.</p>          <a class="more" href="https://github.com/Bassam266/Ultrasound-transducer-characterization-.git" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_5.jpeg" alt="Acoustic scattering of Pickering emulsions"></div>
-      </div>
-      <div class="proj" style="background:var(--ink-2);border-color:var(--line-d);color:#fff">
-        <div class="proj-body">
-          <span class="k">Characterization AND SIGNAL PROCESSING</span>
-          <h3>Pulse-echo measurements platform</h3>
-          <p>A pulse-echo scanning platform that characterizes the polymer films of optical ultrasound sensors at 1&nbsp;µm scan resolution, mapping film thickness and uniformity across the sensor surface.</p>          <a class="more" href="https://github.com/Bassam266/Pulse-echo-measurements-.git" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_8.png" alt="Optical ultrasound sensor signal chain"></div>
-      </div>
-      <div class="proj" style="background:var(--ink-2);border-color:var(--line-d);color:#fff">
-        <div class="proj-body">
-          <span class="k">SENSORS</span>
-          <h3>Sensitivity and frequency response measurements of optical ultrasound sensor </h3>
-          <p>The acousto-optical characterization platform aimed at measuring the sensitivity and frequency response of the fabricated optical-ultrasound sensor.</p>
-          <a class="more" href="https://github.com/Bassam266/Sensitivity-and-frequency-response-measurements-of-optical-ultrasound-sensor.git" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_10.png" alt="2D / 3D image reconstruction"></div>
-      </div>
-      <div class="proj" style="background:var(--ink-2);border-color:var(--line-d);color:#fff">
-        <div class="proj-body">
-          <span class="k">IMAGING</span>
-          <h3>2D / 3D image reconstruction of photoacoustic tomography</h3>
-          <p>Reconstruction pipelines turning raw acoustic data into interpretable ultrasound images.</p>
-          <a class="more" href="#" target="_blank" rel="noopener">in the progress <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_9.jpeg" alt="2D / 3D image reconstruction"></div>
-      </div>
-         <div class="proj" style="background:var(--ink-2);border-color:var(--line-d);color:#fff">
-        <div class="proj-body">
-          <span class="k">SENSORS</span>
-          <h3>Scanning the sensor using the piezoelectric motor</h3>
-            <p>A piezo-driven scanning platform that maps the sensor surface point by point, assessing its homogeneity and identifying the optimal laser interrogation (bias) wavelength at each position.</p>
-          <a class="more" href="https://github.com/Bassam266/Sensor-calibration-analysis-with-scanning.git" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_18.png" alt="GUI"></div>
-      </div>
-       <div class="proj" style="background:var(--ink-2);border-color:var(--line-d);color:#fff">
-        <div class="proj-body">
-          <span class="k">SENSORS</span>
-          <h3>integration OSA with the AOFT and Oscilloscope</h3>
-            <p> This platform integrates an optical spectrum analyzer (OSA) with an acousto-optic tunable filter (AOTF) to scan through the optical signal and locate the most sensitive part of the reflectivity spectrum</p>
-          <a class="more" href="https://github.com/Bassam266/Integration-of-OSA-with-AOTF-for-scanning-through-optical-signals.git" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_19.gif" alt="GUI"></div>
-      </div>
-      <div class="proj" style="background:var(--ink-2);border-color:var(--line-d);color:#fff">
-        <div class="proj-body">
-          <span class="k">Graphical User Interface</span>
-          <h3>The user interface for controlling the acousto-optical characterization platform </h3>
-          <p>Main Features:
-                1. Communicate with the instrument.
-                2. Integrate the instruments with each other.
-                3. Acquire the measured data.
-                4. Visualize the measured data.
-                3. Sensitivity measurement analysis.
-                4. Acoustic/michanical characterization based on the time-of-flight method</p>
-          <a class="more" href="https://github.com/Bassam266/Acosto-optical-characterization-platform-control-by-GUI-with-data-visualization-features.git" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPoto_17.png" alt="GUI"></div>
-      </div>
-         
-    </div>
+    <h1>Projects</h1>
+    <p>Lab platforms, instrument software, image reconstruction and simulations from my work on optical ultrasound sensors. Code is on GitHub; longer write-ups are on Notion.</p>
+    <nav class="toc" aria-label="On this page">
+      <a href="#characterisation">Sensor characterisation</a>
+      <a href="#software">Instrument software</a>
+      <a href="#imaging">Imaging &amp; reconstruction</a>
+      <a href="#simulation">Simulation</a>
+    </nav>
   </div>
 </section>
 
-<!-- ==================== ANIMATION ==================== -->
-<section class="section">
+<!-- ===== SENSOR CHARACTERISATION ===== -->
+<section class="group" id="characterisation">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <!-- <span class="eyebrow">Simulation</span> -->
-      <h2>Ultrasound-optical sensor functionality</h2>
-      <!-- <p>A short animated look at the simulation pipeline.</p> -->
-    </div>
-    <figure class="reveal" style="margin:0 auto;max-width:900px">
-      <img src="BJPhoto_15.gif" alt="Description of the animation" style="display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line);box-shadow:0 18px 40px rgba(10,24,38,.12)">
+    <h2>Sensor characterisation</h2>
+    <p class="group-intro">Platforms I built to measure what a fabricated sensor can actually detect, from the film it is made of to its sensitivity across frequency.</p>
+
+    <figure class="pair">
+      <div>
+        <img src="BJPhoto_15.gif" alt="Animation: photoacoustic wave detection with a Fabry–Pérot sensor" loading="lazy">
+        <figcaption><b>Fig. 1</b> — Photoacoustic detection with a Fabry–Pérot sensor: a pulsed laser generates sound in the absorber, and a second laser reads it out optically.</figcaption>
+      </div>
+      <div>
+        <img src="BJPhoto_16.gif" alt="Animation: optical ultrasound sensor response" loading="lazy">
+        <figcaption><b>Fig. 2</b> — Pressure measurement with the Fabry–Pérot sensor, from alignment to the measured pressure map.</figcaption>
+      </div>
     </figure>
+
+    <article class="entry" id="transducer">
+      <div class="shot"><img class="tall" src="img/transducer.jpg" alt="Hydrophone calibration setup" loading="lazy"><figcaption><b>Fig. 3</b> — Hydrophone calibration setup.</figcaption></div>
+      <div>
+        <span class="tag">Calibration · signal processing</span>
+        <h3>Ultrasound transducer characterisation</h3>
+        <p>A hydrophone-based setup that calibrates the ultrasound transducer by measuring the acoustic pressure it delivers as a function of frequency. This calibration is what makes it possible to determine the noise-equivalent pressure (NEP) of the optical sensors.</p>
+        <a class="go" href="https://github.com/Bassam266/Ultrasound-transducer-characterization-.git" target="_blank" rel="noopener">Code on GitHub →</a>
+      </div>
+    </article>
+
+    <article class="entry" id="pulse-echo">
+      <div class="shot"><img class="tall" src="img/pulse-echo.jpg" alt="Pulse-echo scanning platform" loading="lazy"><figcaption><b>Fig. 4</b> — Pulse-echo scanning platform.</figcaption></div>
+      <div>
+        <span class="tag">Characterisation · signal processing</span>
+        <h3>Pulse-echo measurement platform</h3>
+        <p>A pulse-echo scanning platform that characterises the polymer films of optical ultrasound sensors at 1&nbsp;µm scan resolution, mapping film thickness and uniformity across the sensor surface.</p>
+        <a class="go" href="https://github.com/Bassam266/Pulse-echo-measurements-.git" target="_blank" rel="noopener">Code on GitHub →</a>
+      </div>
+    </article>
+
+    <article class="entry" id="sensitivity">
+      <div class="shot"><img class="tall" src="img/sensitivity.jpg" alt="Acousto-optical characterisation platform" loading="lazy"><figcaption><b>Fig. 5</b> — Acousto-optical characterisation platform.</figcaption></div>
+      <div>
+        <span class="tag">Sensors</span>
+        <h3>Sensitivity and frequency response of optical ultrasound sensors</h3>
+        <p>An acousto-optical characterisation platform that measures the sensitivity and frequency response of each fabricated optical ultrasound sensor.</p>
+        <a class="go" href="https://github.com/Bassam266/Sensitivity-and-frequency-response-measurements-of-optical-ultrasound-sensor.git" target="_blank" rel="noopener">Code on GitHub →</a>
+      </div>
+    </article>
+
+    <article class="entry" id="scanning">
+      <div class="shot"><img class="tall" src="img/piezo-scan.jpg" alt="Piezo-driven sensor scanning stage" loading="lazy"><figcaption><b>Fig. 6</b> — Piezo-driven scanning stage.</figcaption></div>
+      <div>
+        <span class="tag">Sensors</span>
+        <h3>Sensor surface scanning with a piezoelectric stage</h3>
+        <p>A piezo-driven platform that maps the sensor surface point by point, assessing its homogeneity and finding the optimal laser interrogation (bias) wavelength at each position.</p>
+        <a class="go" href="https://github.com/Bassam266/Sensor-calibration-analysis-with-scanning.git" target="_blank" rel="noopener">Code on GitHub →</a>
+      </div>
+    </article>
+
+    <article class="entry" id="osa-aotf">
+      <div class="shot"><img class="fit" src="img/osa-aotf.jpg" alt="Reflectivity spectrum measured with the OSA and AOTF" loading="lazy"><figcaption><b>Fig. 7</b> — Reflectivity spectrum acquired through the AOTF.</figcaption></div>
+      <div>
+        <span class="tag">Sensors · instrument integration</span>
+        <h3>Integrating an OSA with an AOTF and oscilloscope</h3>
+        <p>Combines an optical spectrum analyser (OSA) with an acousto-optic tunable filter (AOTF) to scan through the optical signal and locate the most sensitive part of the reflectivity spectrum.</p>
+        <a class="go" href="https://github.com/Bassam266/Integration-of-OSA-with-AOTF-for-scanning-through-optical-signals.git" target="_blank" rel="noopener">Code on GitHub →</a>
+      </div>
+    </article>
   </div>
 </section>
 
-<!-- ==================== SCIENTIFIC BLOGS ==================== -->
-<section class="section dark" id="blog">
+<!-- ===== SOFTWARE ===== -->
+<section class="group" id="software">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <!-- <span class="eyebrow">Scientific Blogs</span> -->
-      <h2>Scientific Blogs</h2>
-      <p>Longer-form notes on 2D ultrasound image reconstruction and sensor simulation.</p>
-    </div>
-    <div class="proj-grid reveal">
-      <div class="proj" >
-        <div class="proj-body">
-          <span class="k">SIMULATION AND IMAGE RECONSTRUCTION</span>
-          <h3 style="color:#040303">Delay and Sum Beamforming using RF Simulated Data</h3>
-          <p style="color:var(--muted-d)">The blog describes the computational method for image reconstruction in MATLAB, including RF data simulation and Image reconstruction based on DAS.</p>
-          <a class="more" href="https://brick-flyingfish-037.notion.site/Delay-and-Sum-Beamforming-of-Ultrasound-Imaging-164c295e8a50802c8593ed3765cce771" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img" style="max-width:360px;width:100%"><img src="BJPhoto_6.png" alt="Scheme of the simulation"></div>
+    <h2>Instrument software</h2>
+    <article class="entry" id="gui">
+      <div class="shot"><img class="fit" src="img/gui.jpg" alt="Control interface icon" loading="lazy"><figcaption><b>Fig. 8</b> — Control interface for the characterisation platform.</figcaption></div>
+      <div>
+        <span class="tag">Graphical user interface</span>
+        <h3>Control software for the acousto-optical characterisation platform</h3>
+        <p>One interface that runs the whole measurement:</p>
+        <ul>
+          <li>Communicates with each instrument and synchronises them</li>
+          <li>Acquires and visualises the measured data</li>
+          <li>Analyses sensor sensitivity</li>
+          <li>Characterises acoustic and mechanical properties from time of flight</li>
+        </ul>
+        <a class="go" href="https://github.com/Bassam266/Acosto-optical-characterization-platform-control-by-GUI-with-data-visualization-features.git" target="_blank" rel="noopener">Code on GitHub →</a>
       </div>
-      <div class="proj" >
-        <div class="proj-body">
-          <span class="k">IMAGE RECONSTRUCTION</span>
-          <h3 style="color:#0b0b0b">Delay and Sum Beamforming RF Experimental Data</h3>
-          <p style="color:var(--muted-d)">This blog provides all the necessary information for ultrasound image reconstruction using Delay-and-Sum beamforming:
-
-                                        1. RF data analysis and visualization.
-
-                                        2. Image reconstruction from experimental RF data.
-
-                                        3. Comparison of single emission vs. 12 emissions in image reconstruction</p>
-          <a class="more" href="https://brick-flyingfish-037.notion.site/Delay-and-Sum-Beamforming-of-Ultrasound-Imaging-Using-Experimental-Data-170c295e8a50805ab118f3c274d59b0a" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img" style="max-width:360px;width:100%"><img src="BJPhoto_7.png" alt="Scheme of the simulation"></div>
-        </div>
-        <div class="proj" >
-        <div class="proj-body">
-          <span class="k">Sensor</span>
-          <h3 style="color:#0b0b0b">Optical and acoustic numaical analysis and simulation for optical ultrasound sensor</h3>
-          <p style="color:var(--muted-d)">The two key aspects will be addressed:
-
-          1. Reflectivity spectra: The influence of refractive index and spacer thickness on the sensor’s reflectivity spectra and sensitivity range.
-          2. Stress-induced deformation: Analysis of stress-induced deformation as a function of frequency to determine the acoustic phase intensity and dynamic response of the sensor.</p>
-          <a class="more" href="https://brick-flyingfish-037.notion.site/Numerical-Modeling-and-Simulation-of-Fabry-Perot-Sensor-Sensitivity-for-Photoacoustic-Imaging-187c295e8a5080c8ba92cc018cf2e1bd" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img" style="max-width:360px;width:100%"><img src="BJPhoto_11.png" alt="Scheme of the simulation"></div>
-        </div>
-    </div>
-  </div>
-</section>
-<!-- ==================== ANIMATION ==================== -->
-<section class="section">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <!-- <span class="eyebrow">Simulation</span> -->
-      <h2>Ultrasound-optical sensor functionality</h2>
-      <!-- <p>A short animated look at the simulation pipeline.</p> -->
-    </div>
-    <figure class="reveal" style="margin:0 auto;max-width:900px">
-      <img src="BJPhoto_16.gif" alt="Description of the animation" style="display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line);box-shadow:0 18px 40px rgba(10,24,38,.12)">
-    </figure>
-  </div>
-</section>
-<!-- ==================== Acoustic simulation ==================== -->
- 
-<section class="section">
-  <div class="wrap">
-      <div class="sec-head reveal">
-      <!-- <span class="eyebrow">Simulation</span> -->
-      <h2>Acoustic simulation</h2>
-      <p></p>
-    </div>
-    <div class="proj-grid reveal">
-      <div class="proj">
-        <div class="proj-body">
-          <span class="k">SIGNAL PROCESSING</span>
-          <h3>Thin film characterization using pulse echo method with k-Wave</h3>
-          <p>Extracting thin film and acoustic/mechanical properties using pulse echo method with k-Wave.</p>
-          <a class="more" href="https://github.com/Bassam266/acoustic-simulation-with-k-wave.git" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img" style="max-width:400px;width:100%" ><img src="BJPhoto_14.gif" alt="Ultrasound attenuation spectroscopy"></div>
-      </div>
-      <!-- <div class="proj" style="background:var(--ink-2);border-color:var(--line-d);color:#fff">
-        <div class="proj-body">
-          <span class="k">AI</span>
-          <h3>Digital image processing</h3>
-          <p>TThe objective of the Project is to impelement CNN for calcification the image class of the CIFAR-10 data set, that consist of the 10 classes of image.</p>
-          <a class="more" href="https://github.com/Bassam266/Digital-image-processing-/blob/main/Clasify%20image%20CIFAR-10%20by%20CNN.ipynb" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_12.png" alt="Acoustic scattering of Pickering emulsions"></div>
-      </div> -->
-    </div>
+    </article>
   </div>
 </section>
 
-<!-- ==================== AI ==================== -->
- <!-- 
-<section class="section">
+<!-- ===== IMAGING ===== -->
+<section class="group" id="imaging">
   <div class="wrap">
-      <div class="sec-head reveal">
-      <span class="eyebrow">Scientific Blogs</span>
-      <h2>AI in imaging processing</h2>
-      <p>Practical work in sensor characterization, ultrasound signal processing, and image processing.</p>
-    </div>
-    <div class="proj-grid reveal">
-      <div class="proj">
-        <div class="proj-body">
-          <span class="k">SIGNAL PROCESSING</span>
-          <h3>Ultrasound attenuation spectroscopy</h3>
-          <p>Extracting particle-size and concentration information from broadband attenuation measurements of magnetic fluids.</p>
-          <a class="more" href="https://github.com/Bassam266/Signal-Processing" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_4.png" alt="Ultrasound attenuation spectroscopy"></div>
-      </div>
-      <div class="proj" style="background:var(--ink-2);border-color:var(--line-d);color:#fff">
-        <div class="proj-body">
-          <span class="k">AI</span>
-          <h3>Digital image processing</h3>
-          <p>TThe objective of the Project is to impelement CNN for calcification the image class of the CIFAR-10 data set, that consist of the 10 classes of image.</p>
-          <a class="more" href="https://github.com/Bassam266/Digital-image-processing-/blob/main/Clasify%20image%20CIFAR-10%20by%20CNN.ipynb" target="_blank" rel="noopener">Project link <span class="arrow">&rarr;</span></a>
-        </div>
-        <div class="proj-img"><img src="BJPhoto_12.png" alt="Acoustic scattering of Pickering emulsions"></div>
-      </div>
-    </div>
-  </div>
-</section> -->
-<!-- ==================== footer ==================== -->
+    <h2>Imaging &amp; reconstruction</h2>
 
-<footer>
+    <article class="entry" id="pat">
+      <div class="shot"><img class="tall" src="img/pat.jpg" alt="Photoacoustic tomography setup with green laser" loading="lazy"><figcaption><b>Fig. 9</b> — Photoacoustic tomography setup.</figcaption></div>
+      <div>
+        <span class="tag">Imaging</span>
+        <h3>2D / 3D photoacoustic tomography reconstruction</h3>
+        <p>Reconstruction pipelines that turn raw acoustic data into interpretable photoacoustic images.</p>
+        <span class="soon">In progress — code to follow</span>
+      </div>
+    </article>
+
+    <article class="entry" id="das-simulated">
+      <div class="shot"><img class="fit" src="img/das-sim.jpg" alt="Diagram of the delay-and-sum processing chain" loading="lazy"><figcaption><b>Fig. 10</b> — Delay-and-sum processing chain.</figcaption></div>
+      <div>
+        <span class="tag">Write-up · simulation</span>
+        <h3>Delay-and-sum beamforming with simulated RF data</h3>
+        <p>The computational method for image reconstruction in MATLAB: simulating RF data, then reconstructing the image with delay-and-sum (DAS).</p>
+        <a class="go" href="https://brick-flyingfish-037.notion.site/Delay-and-Sum-Beamforming-of-Ultrasound-Imaging-164c295e8a50802c8593ed3765cce771" target="_blank" rel="noopener">Read on Notion →</a>
+      </div>
+    </article>
+
+    <article class="entry" id="das-experimental">
+      <div class="shot"><img class="fit" src="img/das-exp.jpg" alt="Transducer elements scanning rows and columns of an image grid" loading="lazy"><figcaption><b>Fig. 11</b> — Row and column scan over the image grid.</figcaption></div>
+      <div>
+        <span class="tag">Write-up · experiment</span>
+        <h3>Delay-and-sum beamforming with experimental RF data</h3>
+        <ul>
+          <li>RF data analysis and visualisation</li>
+          <li>Image reconstruction from experimental RF data</li>
+          <li>Single emission compared with 12 emissions</li>
+        </ul>
+        <a class="go" href="https://brick-flyingfish-037.notion.site/Delay-and-Sum-Beamforming-of-Ultrasound-Imaging-Using-Experimental-Data-170c295e8a50805ab118f3c274d59b0a" target="_blank" rel="noopener">Read on Notion →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== SIMULATION ===== -->
+<section class="group" id="simulation">
   <div class="wrap">
-    <span class="copy">&copy; <span id="yr"></span> Bassam Jameel &middot; Marseille, France</span>
-    <span class="foot-links">
-      <a href="index.html">Home</a>
-      <a href="projects.html">Technical Projects</a>
-      <a href="achievements.html">Scientific Achievements</a>
+    <h2>Simulation</h2>
+
+    <article class="entry" id="fp-model">
+      <div class="shot"><img class="fit" src="img/fp-sim.jpg" alt="Model of a Fabry–Pérot sensor under laser interrogation" loading="lazy"><figcaption><b>Fig. 12</b> — Sensor model under laser interrogation.</figcaption></div>
+      <div>
+        <span class="tag">Write-up · optics &amp; acoustics</span>
+        <h3>Optical and acoustic modelling of a Fabry–Pérot sensor</h3>
+        <ul>
+          <li><b>Reflectivity spectra:</b> how refractive index and spacer thickness set the sensor's reflectivity and sensitivity range</li>
+          <li><b>Stress-induced deformation:</b> deformation versus frequency, giving the acoustic phase and dynamic response of the sensor</li>
+        </ul>
+        <a class="go" href="https://brick-flyingfish-037.notion.site/Numerical-Modeling-and-Simulation-of-Fabry-Perot-Sensor-Sensitivity-for-Photoacoustic-Imaging-187c295e8a5080c8ba92cc018cf2e1bd" target="_blank" rel="noopener">Read on Notion →</a>
+      </div>
+    </article>
+
+    <article class="entry" id="kwave">
+      <div class="shot"><img class="fit" src="BJPhoto_14.gif" alt="Animation: k-Wave pulse-echo simulation through a thin film" loading="lazy"><figcaption><b>Fig. 13</b> — k-Wave pulse-echo simulation.</figcaption></div>
+      <div>
+        <span class="tag">Signal processing · k-Wave</span>
+        <h3>Thin-film characterisation with pulse-echo simulation</h3>
+        <p>Extracting a thin film's thickness and acoustic/mechanical properties from simulated pulse-echo signals in k-Wave.</p>
+        <a class="go" href="https://github.com/Bassam266/acoustic-simulation-with-k-wave.git" target="_blank" rel="noopener">Code on GitHub →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span data-year></span> Bassam Jameel · Marseille, France</span>
+    <nav>
       <a href="contact.html">Contact</a>
-    </span>
+      <a href="https://github.com/Bassam266" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=Ug_-GUYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
   </div>
 </footer>
 
-<script src="main.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
