@@ -3,12 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bassam Jameel — Optical ultrasound sensing &amp; photoacoustic imaging</title>
-<meta name="description" content="Bassam Jameel, postdoctoral researcher at Institut Fresnel (CNRS / Aix-Marseille University), building optical ultrasound sensors for photoacoustic imaging.">
+<title>Bassam Jameel — Sensors, ultrasound, optics &amp; imaging</title>
+<meta name="description" content="Bassam Jameel, physicist and postdoctoral researcher at Institut Fresnel (CNRS / Aix-Marseille University), working across sensors, signal processing, ultrasound, optics and imaging.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<script>/* apply saved or system theme before paint */
+(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.dataset.theme=t})();</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -17,15 +21,19 @@
 <header class="top">
   <div class="wrap">
     <a class="name" href="index.html">Bassam Jameel</a>
-    <button class="menu" aria-label="Menu" aria-expanded="false">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
-    </button>
     <nav class="nav">
       <a href="projects.html">Projects</a>
       <a href="achievements.html">Publications &amp; talks</a>
       <a href="contact.html">Contact</a>
       <a class="cv" href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </nav>
+    <button class="theme" type="button" aria-label="Switch to dark mode">
+      <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+    </button>
+    <button class="menu" aria-label="Menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
   </div>
 </header>
 
@@ -34,21 +42,16 @@
 <!-- ===== HERO ===== -->
 <section class="hero">
   <div class="wrap">
+    <h1>Bassam<br>Jameel</h1>
     <div>
-      <h1>Bassam<br>Jameel</h1>
       <p class="role"><b>Postdoctoral researcher</b> · Institut Fresnel, CNRS / Aix-Marseille University</p>
-      <p class="lede">I build high-frequency optical ultrasound sensors for photoacoustic imaging, and the instruments, software and reconstruction methods that turn their signals into images.</p>
+      <p class="lede">Physicist working across sensors, signal processing, ultrasound, optics and imaging. I design and characterise sensors, build the instruments and software that read them out, and turn the signals they record into images.</p>
       <div class="actions">
-        <a class="btn" href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">Download CV</a>
         <a class="plain" href="projects.html">See projects →</a>
         <a class="plain" href="https://github.com/Bassam266" target="_blank" rel="noopener">GitHub</a>
         <a class="plain" href="https://scholar.google.com/citations?user=Ug_-GUYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
       </div>
     </div>
-    <figure class="figure">
-      <div class="plot"><svg id="fp" role="img" aria-label="Reflectivity curve of a Fabry–Pérot sensor with the bias point on the steepest slope, moving as an acoustic wave passes, and the resulting reflected-light signal."></svg></div>
-      <figcaption><b>Fig. 1</b> — How a Fabry–Pérot ultrasound sensor works. The laser is tuned to the steepest point of a reflectivity fringe; a passing sound wave shifts the fringe, and the reflected light carries the acoustic signal.</figcaption>
-    </figure>
   </div>
 </section>
 
@@ -62,7 +65,7 @@
       <p>My PhD was on non-destructive characterisation of complex colloids, magnetic fluids and Pickering emulsions, using ultrasound attenuation spectroscopy, acoustic scattering models and numerical simulation.</p>
     </div>
     <dl class="facts">
-      <div><dt>Now</dt><dd>Postdoc, Institut Fresnel, Marseille</dd></div>
+      <div><dt>Current</dt><dd>Postdoc, Institut Fresnel, Marseille</dd></div>
       <div><dt>PhD, physics · 2024</dt><dd>Adam Mickiewicz University, Poznań</dd></div>
       <div><dt>Methods</dt><dd>Optical sensing, pulse-echo, attenuation spectroscopy, k-Wave, beamforming</dd></div>
       <div><dt>Tools</dt><dd>MATLAB, Python, instrument control &amp; GUIs</dd></div>
@@ -101,7 +104,7 @@
 <section class="band">
   <div class="wrap">
     <div class="band-head">
-      <h2>Recent publications</h2>
+      <h2>Selected publications</h2>
       <a href="achievements.html">All publications &amp; talks →</a>
     </div>
     <ol class="pubs">
