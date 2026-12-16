@@ -1,90 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact — Bassam Jameel</title>
-<meta name="description" content="Get in touch with Bassam Jameel — address, phone, email, and social links. Based in Marseille, France." />
+<meta name="description" content="How to reach Bassam Jameel: email, phone and address in Marseille.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>/* apply saved or system theme before paint */
+(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.dataset.theme=t})();</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header id="header">
-  <div class="wrap bar">
-    <a class="brand" href="index.html" aria-label="Bassam Jameel — home">
-      <span class="mark">BJ</span><span class="name">Bassam Jameel</span>
-    </a>
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-    </button>
-    <nav class="links" id="nav">
-      <a href="index.html">Home</a>
-      <a href="projects.html">Technical Projects</a>
-      <a href="achievements.html">Scientific Achievements</a>
-      <a class="btn btn-ghost active" href="contact.html" aria-current="page">Get in touch</a>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="index.html">Bassam Jameel</a>
+    <nav class="nav">
+      <a href="projects.html">Projects</a>
+      <a href="achievements.html">Publications &amp; talks</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a class="cv" href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </nav>
+    <button class="theme" type="button" aria-label="Switch to dark mode">
+      <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+    </button>
+    <button class="menu" aria-label="Menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
   </div>
 </header>
 
-<section class="page-hero">
+<main id="main">
+
+<section class="page-head">
   <div class="wrap">
-    <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
-    <h1>Let's get in touch</h1>
-    <p>Open to collaborations in ultrasound sensing, imaging, and non-destructive evaluation.</p>
+    <h1>Contact</h1>
+    <p>Open to collaborations and positions in ultrasound sensing, optics, signal processing and imaging. Email is the fastest way to reach me.</p>
   </div>
-  <svg class="wline" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 H300 l20-22 30 44 25-52 18 40 22-18 H1200" fill="none" stroke="#1CC4D6" stroke-width="2" opacity=".6"/></svg>
 </section>
 
-<!-- ==================== CONTACT ==================== -->
-<section class="section dark">
-  <div class="wrap contact-grid">
-    <div class="reveal">
-      <span class="eyebrow">Reach me</span>
-      <div class="sec-head" style="margin:1rem 0 0"><h2>Contact details</h2></div>
-      <div class="contact-list">
-        <div class="row">
-          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-          <div><small>Address</small><span>129 Av. du Merlan, 13014 Marseille, France</span></div>
-        </div>
-        <div class="row">
-          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.4-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></span>
-          <div><small>Phone</small><a href="tel:+330773592671">+33 07 73 59 26 71</a><br><a href="https://wa.me/48577862336">+48 577 862 336 (WhatsApp)</a></div>
-        </div>
-        <div class="row">
-          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></span>
-          <div><small>Email</small><a href="mailto:bassam.mufeed.jameel@gmail.com">bassam.mufeed.jameel@gmail.com</a></div>
-        </div>
-      </div>
-
-      <!-- EDIT: paste your real profile URLs -->
-      <div class="socials">
-        <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 002.5 6 2.5 2.5 0 005 8.5 2.5 2.5 0 007.5 6 2.5 2.5 0 004.98 3.5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
-        <a href="#" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 002 12c0 4.4 2.9 8.2 6.8 9.5.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8.1-.7.3-1.1.6-1.4-2.2-.2-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.8-4.6 5 .3.3.7 1 .7 2v2.9c0 .3.2.6.7.5A10 10 0 0022 12 10 10 0 0012 2z"/></svg></a>
-        <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0022 12z"/></svg></a>
-      </div>
-    </div>
-
-    <div class="map reveal">
-      <iframe title="Location — Marseille" loading="lazy" src="https://maps.google.com/maps?q=129%20Av.%20du%20Merlan%2C%2013014%20Marseille&t=m&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+<section class="group">
+  <div class="wrap contact">
+    <dl class="facts">
+      <div><dt>Email</dt><dd><a href="mailto:bassam.mufeed.jameel@gmail.com">bassam.mufeed.jameel@gmail.com</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+33773592671">+33 7 73 59 26 71</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/48577862336" target="_blank" rel="noopener">+48 577 862 336</a></dd></div>
+      <div><dt>Address</dt><dd>129 Av. du Merlan, 13014 Marseille, France</dd></div>
+      <div><dt>Profiles</dt><dd><a href="https://github.com/Bassam266" target="_blank" rel="noopener">GitHub</a> · <a href="https://scholar.google.com/citations?user=Ug_-GUYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a></dd></div>
+    </dl>
+    <div class="map">
+      <iframe title="Map of 129 Av. du Merlan, 13014 Marseille, France" loading="lazy" src="https://maps.google.com/maps?q=129%20Av.%20du%20Merlan%2C%2013014%20Marseille&amp;t=m&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
     </div>
   </div>
 </section>
 
-<footer>
+</main>
+
+<footer class="foot">
   <div class="wrap">
-    <span class="copy">&copy; <span id="yr"></span> Bassam Jameel &middot; Marseille, France</span>
-    <span class="foot-links">
-      <a href="index.html">Home</a>
-      <a href="projects.html">Technical Projects</a>
-      <a href="achievements.html">Scientific Achievements</a>
+    <span>© <span data-year></span> Bassam Jameel · Marseille, France</span>
+    <nav>
       <a href="contact.html">Contact</a>
-    </span>
+      <a href="https://github.com/Bassam266" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=Ug_-GUYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="Bassam_Jameel_CV.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
   </div>
 </footer>
 
-<script src="main.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
